@@ -11,13 +11,13 @@
 # Progress log
 
 ## Current status
-- Phase: 0 (setup)
-- Last tool used: (Antigravity / Codex / chat)
-- Last commit: (message)
+- Phase: 0 & 1 completed
+- Last tool used: Virtualbox, Wazuh
+- Last commit: "Update progress log"
 
 ## Done
-- [ ] Phase 0: repo, venv, .env, .gitignore, pre-commit, README intro
-- [ ] Phase 1: lab (or dataset track)
+- [X] Phase 0: repo, venv, .env, .gitignore, pre-commit, README intro
+- [X] Phase 1: lab (or dataset track)
 - [ ] Phase 2: data generated and labeled
 - [ ] Phase 3: ingest
 - [ ] Phase 4: dedup
