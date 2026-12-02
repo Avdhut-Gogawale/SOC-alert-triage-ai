@@ -1,0 +1,38 @@
+activity_id,start_utc,end_utc,source,target,description,label,include_in_dataset,notes,activity_type,run,split
+A001,2026-12-02 06:22:18,2026-12-02 06:22:38,windows-host,victim-ubuntu,normal ssh login and logout,benign,yes,,B1,1,dev
+A002,2026-12-02 06:22:49,2026-12-02 06:23:09,windows-host,victim-ubuntu,normal ssh login and logout,benign,yes,,B1,2,dev
+A003,2026-12-02 06:23:05,2026-12-02 06:23:25,windows-host,victim-ubuntu,mistyped password then correct login,benign,yes,,B2,1,dev
+A004,2026-12-02 06:23:39,2026-12-02 06:23:59,windows-host,victim-ubuntu,mistyped password then correct login,benign,yes,,B2,2,dev
+A005,2026-12-02 06:23:58,2026-12-02 06:24:18,windows-host,victim-ubuntu,normal ssh login and logout,benign,yes,,B1,3,test
+A006,2026-12-02 06:24:24,2026-12-02 06:24:44,windows-host,victim-ubuntu,mistyped password then correct login,benign,yes,,B2,3,test
+AUTO001,2026-12-02 06:13:49,2026-12-02 06:14:00,victim-ubuntu,victim-ubuntu,admin sudo use,benign,yes,,B3,1,dev
+AUTO002,2026-12-02 06:17:00,2026-12-02 06:18:26,victim-ubuntu,victim-ubuntu,package install and removal,benign,yes,,B4,1,dev
+AUTO003,2026-12-02 06:21:26,2026-12-02 06:21:56,victim-ubuntu,victim-ubuntu,legitimate scheduled job in cron.d,benign,yes,,B5,1,dev
+AUTO004,2026-12-02 06:24:57,2026-12-02 06:25:28,victim-ubuntu,victim-ubuntu,admin creates and removes a normal user,benign,yes,,B6,1,dev
+AUTO005,2026-12-02 06:28:28,2026-12-02 06:28:59,victim-ubuntu,victim-ubuntu,agent restart,benign,yes,,B8,1,dev
+AUTO006,2026-12-02 06:31:59,2026-12-02 06:32:10,victim-ubuntu,victim-ubuntu,admin sudo use,benign,yes,,B3,2,dev
+AUTO007,2026-12-02 06:35:10,2026-12-02 06:36:26,victim-ubuntu,victim-ubuntu,package install and removal,benign,yes,,B4,2,dev
+AUTO008,2026-12-02 06:39:26,2026-12-02 06:39:57,victim-ubuntu,victim-ubuntu,legitimate scheduled job in cron.d,benign,yes,,B5,2,dev
+AUTO009,2026-12-02 06:42:57,2026-12-02 06:43:28,victim-ubuntu,victim-ubuntu,admin creates and removes a normal user,benign,yes,,B6,2,dev
+AUTO010,2026-12-02 06:46:28,2026-12-02 06:46:57,victim-ubuntu,victim-ubuntu,agent restart,benign,yes,,B8,2,dev
+AUTO011,2026-12-02 06:49:57,2026-12-02 06:50:07,victim-ubuntu,victim-ubuntu,admin sudo use,benign,yes,,B3,3,test
+AUTO012,2026-12-02 06:53:07,2026-12-02 06:54:17,victim-ubuntu,victim-ubuntu,package install and removal,benign,yes,,B4,3,test
+AUTO013,2026-12-02 06:57:17,2026-12-02 06:57:48,victim-ubuntu,victim-ubuntu,legitimate scheduled job in cron.d,benign,yes,,B5,3,test
+AUTO014,2026-12-02 07:00:48,2026-12-02 07:01:20,victim-ubuntu,victim-ubuntu,admin creates and removes a normal user,benign,yes,,B6,3,test
+AUTO015,2026-12-02 07:04:20,2026-12-02 07:04:48,victim-ubuntu,victim-ubuntu,agent restart,benign,yes,,B8,3,test
+A999,2026-12-02 08:08:54,2026-12-02 08:08:54,setup,victim-ubuntu,created weak test account labuser2 for attack simulation,excluded,no,setup only,setup,,
+ATK001,2026-12-02 12:59:25,2026-12-02 12:59:26,kali,victim-ubuntu,SSH brute force; non-existent user,true_positive,yes,,brute_fail,1,dev
+ATK002,2026-12-02 13:02:26,2026-12-02 13:02:30,kali,victim-ubuntu,SSH brute force; successful login,true_positive,yes,,brute_success,1,dev
+ATK003,2026-12-02 13:05:30,2026-12-02 13:05:45,kali,victim-ubuntu,Attacker plants cron persistence via compromised account,true_positive,yes,,cron_persistence,1,dev
+ATK004,2026-12-02 13:08:45,2026-12-02 13:09:12,kali,victim-ubuntu,Attacker adds SSH key to authorized_keys,true_positive,yes,,backdoor_key,1,dev
+ATK005,2026-12-02 13:12:12,2026-12-02 13:13:42,kali,victim-ubuntu,Web reconnaissance scan against Apache,true_positive,yes,,web_scan,1,dev
+ATK006,2026-12-02 13:16:42,2026-12-02 13:16:43,kali,victim-ubuntu,SSH brute force; non-existent user,true_positive,yes,,brute_fail,2,dev
+ATK007,2026-12-02 13:19:43,2026-12-02 13:19:46,kali,victim-ubuntu,SSH brute force; successful login,true_positive,yes,,brute_success,2,dev
+ATK008,2026-12-02 13:22:47,2026-12-02 13:23:00,kali,victim-ubuntu,Attacker plants cron persistence via compromised account,true_positive,yes,,cron_persistence,2,dev
+ATK009,2026-12-02 13:26:00,2026-12-02 13:26:15,kali,victim-ubuntu,Attacker adds SSH key to authorized_keys,true_positive,yes,,backdoor_key,2,dev
+ATK010,2026-12-02 13:29:15,2026-12-02 13:30:45,kali,victim-ubuntu,Web reconnaissance scan against Apache,true_positive,yes,,web_scan,2,dev
+ATK011,2026-12-02 13:33:45,2026-12-02 13:33:46,kali,victim-ubuntu,SSH brute force; non-existent user,true_positive,yes,,brute_fail,3,test
+ATK012,2026-12-02 13:36:46,2026-12-02 13:36:47,kali,victim-ubuntu,SSH brute force; successful login,true_positive,yes,,brute_success,3,test
+ATK013,2026-12-02 13:39:48,2026-12-02 13:39:51,kali,victim-ubuntu,Attacker plants cron persistence via compromised account,true_positive,yes,,cron_persistence,3,test
+ATK014,2026-12-02 13:42:51,2026-12-02 13:42:55,kali,victim-ubuntu,Attacker adds SSH key to authorized_keys,true_positive,yes,,backdoor_key,3,test
+ATK015,2026-12-02 13:45:55,2026-12-02 13:47:25,kali,victim-ubuntu,Web reconnaissance scan against Apache,true_positive,yes,,web_scan,3,test
