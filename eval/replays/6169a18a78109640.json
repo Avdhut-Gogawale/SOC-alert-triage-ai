@@ -1,0 +1,34 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.7,
+    "mitre_techniques": [
+      "Create Account"
+    ],
+    "evidence": [
+      "description",
+      "agent_name",
+      "users",
+      "score_breakdown",
+      "enrichment",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "Unable to verify if group addition was authorized",
+      "No correlation with known malicious activity"
+    ],
+    "recommended_actions": [
+      "Verify with system administrator whether the new group creation was intended",
+      "Check recent audit logs for related privileged actions",
+      "Monitor the account for any subsequent privilege escalation or suspicious activity",
+      "Restrict group creation to authorized privileged accounts"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "6169a18a78109640",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

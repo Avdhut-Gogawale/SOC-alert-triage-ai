@@ -1,0 +1,31 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.65,
+    "mitre_techniques": [],
+    "evidence": [
+      "description",
+      "users",
+      "score_breakdown.total",
+      "enrichment.asset_criticality",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "Authorization status of the new group addition is unknown",
+      "Whether labuser1 is a legitimate user or attacker"
+    ],
+    "recommended_actions": [
+      "Confirm if the creation of group 'labuser1' was authorized",
+      "Review recent admin actions on victim-ubuntu",
+      "Check for any related privilege escalation attempts",
+      "Monitor for additional group or account changes"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "848308efebe4391f",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

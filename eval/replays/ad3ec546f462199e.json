@@ -1,0 +1,36 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.65,
+    "mitre_techniques": [
+      "T1078"
+    ],
+    "evidence": [
+      "description",
+      "mitre_ids",
+      "score_breakdown",
+      "enrichment",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "source IP address not provided",
+      "whether the root-initiated session was authorized",
+      "context of recent privileged activity on the asset"
+    ],
+    "recommended_actions": [
+      "Verify that the root-initiated session for user avdhut was legitimate (e.g., sudo or scheduled task)",
+      "Check recent authentication logs for similar sessions and any anomalies",
+      "Correlate with other logs (e.g., sudo, su, auditd) to confirm authorized activity",
+      "If the session is unexpected, investigate potential credential compromise or misuse of privileged accounts",
+      "Monitor the asset for further privileged logins or suspicious activity",
+      "Consider tightening PAM or SSH policies on the critical asset"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "ad3ec546f462199e",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

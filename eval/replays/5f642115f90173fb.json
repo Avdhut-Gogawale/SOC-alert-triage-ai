@@ -1,0 +1,36 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.66,
+    "mitre_techniques": [
+      "T1070.004",
+      "T1485"
+    ],
+    "evidence": [
+      "description",
+      "mitre_ids",
+      "asset_criticality",
+      "score_breakdown.total",
+      "enrichment.status",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "no evidence that the file deletion was authorized",
+      "source of deletion (user or process) is unknown"
+    ],
+    "recommended_actions": [
+      "Check system and audit logs for user/process activity at 2026-12-02T06:21:56Z",
+      "Verify whether the deletion of /etc/cron.d/backup-check was part of a legitimate admin change",
+      "Restore the deleted cron file from backup or recreate it if needed",
+      "Monitor the host for additional file deletions or suspicious activity",
+      "Increase auditing and alerting on critical assets for file system changes"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "5f642115f90173fb",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

@@ -1,0 +1,78 @@
+# Risk scoring weights, thresholds, hard overrides, and auto-suppress rules.
+# Tune weights and thresholds on the dev set only (never on the test set).
+
+weights:
+  rule_level_max_points: 30
+  rule_level_max_scale: 15
+  ioc_reputation:
+    high_vt_engines: 5
+    high_abuse_score: 75
+    high_points: 25
+    medium_vt_engines: 1
+    medium_abuse_score: 25
+    medium_points: 12
+  asset_criticality:
+    critical: 15
+    high: 10
+    medium: 5
+    low: 0
+  mitre_tactic:
+    sensitive_tactics:
+      - "Credential Access"
+      - "Lateral Movement"
+      - "Privilege Escalation"
+      - "Persistence"
+      - "Exfiltration"
+    sensitive_points: 20
+    other_points: 10
+  repetition:
+    - min_count: 100
+      points: 10
+    - min_count: 20
+      points: 6
+    - min_count: 5
+      points: 3
+
+thresholds:
+  escalate_min: 55
+  borderline_min: 30
+  low_priority_min: 15
+
+overrides:
+  # Floor 1: Severe Wazuh rule always escalates.
+  rule_level_escalate: 12
+
+  # Floor 2: Critical asset + sensitive tactic escalates ONLY when
+  # highest_rule_level >= 5 (mandatory AND) AND corroborated by severity/count/success/IOC
+  # (prevents level-3 routine sudo/PAM noise from escalating regardless of count).
+  critical_asset_tactic_escalate:
+    enabled: true
+    min_rule_level: 5
+    min_corroboration_rule_level: 7
+    min_count: 10
+
+  # Floor 3: Sensitive tactic alone is NOT enough; requires corroboration
+  # (high alert count, success after failure, or malicious IOC).
+  sensitive_tactic_review:
+    min_count: 10
+
+  # Floor 4: High-severity rule level goes to at least Analyst review.
+  rule_level_review: 10
+
+  # Floor 5: Any malicious IOC goes to at least Analyst review.
+  malicious_ioc_review:
+    min_vt_engines: 1
+    min_abuse_score: 25
+
+  # Floor 6: Failed/unavailable enrichment on a non-trivial alert goes to Analyst review.
+  unavailable_enrichment_min_rule_level: 5
+
+auto_suppress:
+  max_score_exclusive: 15
+  max_rule_level: 5
+  very_low_score_max: 10
+
+eval:
+  min_alerted_attack_run_recall: 0.95
+  min_overall_attack_run_recall: 0.75
+  assumed_minutes_per_alert: 5.0

@@ -1,0 +1,38 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.7,
+    "mitre_techniques": [
+      "T1110.001",
+      "T1021.004"
+    ],
+    "evidence": [
+      "description",
+      "src_ip",
+      "count",
+      "users",
+      "mitre_ids",
+      "score_breakdown",
+      "enrichment.asset_criticality"
+    ],
+    "unconfirmed": [
+      "Whether the source IP 192.168.56.1 is an authorized internal host",
+      "Intent behind the repeated failed login attempts"
+    ],
+    "recommended_actions": [
+      "Verify that the source IP belongs to a legitimate user or system",
+      "Check for successful login events for user avdhut around the same timeframe",
+      "Implement account lockout or rate limiting for SSH authentication failures",
+      "Consider temporary blocking or monitoring of the source IP",
+      "Review SSH configuration for strong authentication methods (e.g., MFA, key-based auth)",
+      "Increase logging and alerting on repeated authentication failures on critical assets"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "4edbb024dfd5a26d",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

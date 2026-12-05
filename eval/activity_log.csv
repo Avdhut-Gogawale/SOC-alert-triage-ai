@@ -21,18 +21,18 @@ AUTO013,2026-12-02 06:57:17,2026-12-02 06:57:48,victim-ubuntu,victim-ubuntu,legi
 AUTO014,2026-12-02 07:00:48,2026-12-02 07:01:20,victim-ubuntu,victim-ubuntu,admin creates and removes a normal user,benign,yes,,B6,3,test
 AUTO015,2026-12-02 07:04:20,2026-12-02 07:04:48,victim-ubuntu,victim-ubuntu,agent restart,benign,yes,,B8,3,test
 A999,2026-12-02 08:08:54,2026-12-02 08:08:54,setup,victim-ubuntu,created weak test account labuser2 for attack simulation,excluded,no,setup only,setup,,
-ATK001,2026-12-02 12:59:25,2026-12-02 12:59:26,kali,victim-ubuntu,SSH brute force; non-existent user,true_positive,yes,,brute_fail,1,dev
-ATK002,2026-12-02 13:02:26,2026-12-02 13:02:30,kali,victim-ubuntu,SSH brute force; successful login,true_positive,yes,,brute_success,1,dev
-ATK003,2026-12-02 13:05:30,2026-12-02 13:05:45,kali,victim-ubuntu,Attacker plants cron persistence via compromised account,true_positive,yes,,cron_persistence,1,dev
-ATK004,2026-12-02 13:08:45,2026-12-02 13:09:12,kali,victim-ubuntu,Attacker adds SSH key to authorized_keys,true_positive,yes,,backdoor_key,1,dev
-ATK005,2026-12-02 13:12:12,2026-12-02 13:13:42,kali,victim-ubuntu,Web reconnaissance scan against Apache,true_positive,yes,,web_scan,1,dev
-ATK006,2026-12-02 13:16:42,2026-12-02 13:16:43,kali,victim-ubuntu,SSH brute force; non-existent user,true_positive,yes,,brute_fail,2,dev
-ATK007,2026-12-02 13:19:43,2026-12-02 13:19:46,kali,victim-ubuntu,SSH brute force; successful login,true_positive,yes,,brute_success,2,dev
-ATK008,2026-12-02 13:22:47,2026-12-02 13:23:00,kali,victim-ubuntu,Attacker plants cron persistence via compromised account,true_positive,yes,,cron_persistence,2,dev
-ATK009,2026-12-02 13:26:00,2026-12-02 13:26:15,kali,victim-ubuntu,Attacker adds SSH key to authorized_keys,true_positive,yes,,backdoor_key,2,dev
-ATK010,2026-12-02 13:29:15,2026-12-02 13:30:45,kali,victim-ubuntu,Web reconnaissance scan against Apache,true_positive,yes,,web_scan,2,dev
-ATK011,2026-12-02 13:33:45,2026-12-02 13:33:46,kali,victim-ubuntu,SSH brute force; non-existent user,true_positive,yes,,brute_fail,3,test
-ATK012,2026-12-02 13:36:46,2026-12-02 13:36:47,kali,victim-ubuntu,SSH brute force; successful login,true_positive,yes,,brute_success,3,test
-ATK013,2026-12-02 13:39:48,2026-12-02 13:39:51,kali,victim-ubuntu,Attacker plants cron persistence via compromised account,true_positive,yes,,cron_persistence,3,test
-ATK014,2026-12-02 13:42:51,2026-12-02 13:42:55,kali,victim-ubuntu,Attacker adds SSH key to authorized_keys,true_positive,yes,,backdoor_key,3,test
-ATK015,2026-12-02 13:45:55,2026-12-02 13:47:25,kali,victim-ubuntu,Web reconnaissance scan against Apache,true_positive,yes,,web_scan,3,test
+ATK002,2026-12-03 08:24:46,2026-12-03 08:24:47,kali,victim-ubuntu,SSH brute force; successful login,true_positive,yes,,brute_success,1,dev
+ATK003,2026-12-03 08:27:48,2026-12-03 08:27:52,kali,victim-ubuntu,Attacker plants cron persistence via compromised account,true_positive,yes,,cron_persistence,1,dev
+ATK004,2026-12-03 08:30:52,2026-12-03 08:30:55,kali,victim-ubuntu,Attacker adds SSH key to authorized_keys,true_positive,yes,,backdoor_key,1,dev
+ATK005,2026-12-03 08:33:56,2026-12-03 08:35:26,kali,victim-ubuntu,Web reconnaissance scan against Apache,true_positive,yes,,web_scan,1,dev
+ATK007,2026-12-03 08:41:27,2026-12-03 08:41:28,kali,victim-ubuntu,SSH brute force; successful login,true_positive,yes,,brute_success,2,dev
+ATK008,2026-12-03 08:44:29,2026-12-03 08:44:32,kali,victim-ubuntu,Attacker plants cron persistence via compromised account,true_positive,yes,,cron_persistence,2,dev
+ATK009,2026-12-03 08:47:32,2026-12-03 08:47:36,kali,victim-ubuntu,Attacker adds SSH key to authorized_keys,true_positive,yes,,backdoor_key,2,dev
+ATK010,2026-12-03 08:50:36,2026-12-03 08:52:06,kali,victim-ubuntu,Web reconnaissance scan against Apache,true_positive,yes,,web_scan,2,dev
+ATK012,2026-12-03 08:58:06,2026-12-03 08:58:07,kali,victim-ubuntu,SSH brute force; successful login,true_positive,yes,,brute_success,3,test
+ATK013,2026-12-03 09:01:07,2026-12-03 09:01:12,kali,victim-ubuntu,Attacker plants cron persistence via compromised account,true_positive,yes,,cron_persistence,3,test
+ATK014,2026-12-03 09:04:12,2026-12-03 09:04:16,kali,victim-ubuntu,Attacker adds SSH key to authorized_keys,true_positive,yes,,backdoor_key,3,test
+ATK015,2026-12-03 09:07:16,2026-12-03 09:08:46,kali,victim-ubuntu,Web reconnaissance scan against Apache,true_positive,yes,,web_scan,3,test
+FIX001,2026-12-03 09:39:38,2026-12-03 09:39:55,kali,victim-ubuntu,SSH brute force; non-existent user,true_positive,yes,,brute_fail,1,dev
+FIX002,2026-12-03 09:42:55,2026-12-03 09:43:17,kali,victim-ubuntu,SSH brute force; non-existent user,true_positive,yes,,brute_fail,2,dev
+FIX003,2026-12-03 09:46:17,2026-12-03 09:46:36,kali,victim-ubuntu,SSH brute force; non-existent user,true_positive,yes,,brute_fail,3,test

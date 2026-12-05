@@ -1,0 +1,35 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.65,
+    "mitre_techniques": [
+      "T1070.004",
+      "T1485"
+    ],
+    "evidence": [
+      "description",
+      "mitre_ids",
+      "asset_criticality",
+      "score_breakdown.total",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "Assume deletion was not part of scheduled maintenance",
+      "Unclear if deletion was authorized"
+    ],
+    "recommended_actions": [
+      "Verify if deletion of /etc/cron.d/backup-check was authorized",
+      "Check system logs for related activity around 2026-12-02T06:39:56Z",
+      "Restore the cron file from backup if needed",
+      "Monitor for further file deletions on the critical asset",
+      "Notify the system owner or admin of the incident"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "10020213d3f895f7",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

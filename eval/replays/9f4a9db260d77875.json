@@ -1,0 +1,38 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.62,
+    "mitre_techniques": [
+      "T1110.001"
+    ],
+    "evidence": [
+      "description",
+      "src_ip",
+      "users",
+      "mitre_ids",
+      "score_breakdown",
+      "enrichment",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "legitimacy of source IP 192.168.56.1",
+      "whether user avdhut intentionally attempted login",
+      "potential presence of brute‑force tool"
+    ],
+    "recommended_actions": [
+      "Correlate these failed attempts with any successful logins for user avdhut",
+      "Increase monitoring of authentication events on the critical Ubuntu asset",
+      "Enforce account lockout after a defined number of failed attempts",
+      "Verify that the source IP belongs to an authorized internal host",
+      "Consider enabling multi‑factor authentication for privileged accounts",
+      "Review SSH configuration for rate‑limiting or intrusion‑prevention settings"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "9f4a9db260d77875",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

@@ -1,0 +1,35 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.73,
+    "mitre_techniques": [
+      "T1562.001"
+    ],
+    "evidence": [
+      "description",
+      "mitre_ids",
+      "score_breakdown.total",
+      "enrichment.asset_criticality",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "Cause of agent stop unknown",
+      "No external IOC evidence",
+      "Potential legitimate maintenance activity"
+    ],
+    "recommended_actions": [
+      "Check the status of the Wazuh agent on victim-ubuntu",
+      "Confirm whether the stop was intentional (e.g., maintenance)",
+      "Search for related events on the host and network",
+      "Review recent changes to security configurations",
+      "Restart the agent if it was stopped unintentionally"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "cd3ee6c8bf9bdf37",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

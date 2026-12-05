@@ -1,0 +1,34 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.65,
+    "mitre_techniques": [
+      "T1562.001"
+    ],
+    "evidence": [
+      "description",
+      "mitre_ids",
+      "score_breakdown",
+      "enrichment.asset_criticality",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "src_ip unknown",
+      "cause of agent stop unconfirmed"
+    ],
+    "recommended_actions": [
+      "Verify the Wazuh agent service status on victim-ubuntu",
+      "Attempt to restart the agent and monitor for recurrence",
+      "Check system and Wazuh logs for any preceding suspicious activity",
+      "Validate the integrity of the agent binaries and configuration files",
+      "Escalate to incident response if the agent repeatedly stops or evidence of tampering appears"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "19c9fdbf8f14e523",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

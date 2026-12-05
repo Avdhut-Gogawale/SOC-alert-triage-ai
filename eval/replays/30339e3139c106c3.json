@@ -1,0 +1,40 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.73,
+    "mitre_techniques": [
+      "T1110.001"
+    ],
+    "evidence": [
+      "description",
+      "src_ip",
+      "count",
+      "first_seen",
+      "last_seen",
+      "highest_rule_level",
+      "mitre_ids",
+      "score_breakdown",
+      "enrichment.asset_criticality",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "source IP ownership (internal vs attacker)",
+      "intended user for login attempts",
+      "whether legitimate admin activity"
+    ],
+    "recommended_actions": [
+      "Verify ownership of source IP 192.168.56.30 and confirm if login attempts were authorized",
+      "Check authentication logs for successful logins from same source",
+      "Implement account lockout after repeated failures",
+      "Enforce multi-factor authentication for privileged accounts",
+      "Increase monitoring on critical asset victim-ubuntu for further suspicious activity"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "30339e3139c106c3",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

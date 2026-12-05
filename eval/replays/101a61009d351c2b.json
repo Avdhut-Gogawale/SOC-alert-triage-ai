@@ -1,0 +1,34 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.68,
+    "mitre_techniques": [
+      "T1562.001"
+    ],
+    "evidence": [
+      "description",
+      "mitre_ids",
+      "score_breakdown.total",
+      "enrichment.asset_criticality",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "Cause of agent stop is unknown (could be legitimate shutdown or crash)",
+      "No corroborating indicators of compromise were found"
+    ],
+    "recommended_actions": [
+      "Verify the Wazuh agent status on victim-ubuntu",
+      "Determine if the agent stop was intentional (maintenance, reboot)",
+      "Check system logs for errors or crashes around 2026-12-02T07:04:21Z",
+      "Ensure the agent reconnects to the Wazuh manager",
+      "Monitor for additional alerts from this host"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "101a61009d351c2b",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

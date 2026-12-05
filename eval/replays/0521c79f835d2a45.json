@@ -1,0 +1,34 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.7,
+    "mitre_techniques": [
+      "T1562.001"
+    ],
+    "evidence": [
+      "description",
+      "mitre_ids",
+      "score_breakdown.total",
+      "enrichment.asset_criticality",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "Reason for agent stop unknown",
+      "No source IP or user context"
+    ],
+    "recommended_actions": [
+      "Check agent status on victim-ubuntu",
+      "Verify if the agent was intentionally stopped or crashed",
+      "Review recent changes or updates on the host",
+      "Correlate with other logs for abnormal activity",
+      "Consider restarting the agent if appropriate"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "0521c79f835d2a45",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

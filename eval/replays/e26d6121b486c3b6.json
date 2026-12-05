@@ -1,0 +1,35 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.65,
+    "mitre_techniques": [
+      "T1078"
+    ],
+    "evidence": [
+      "description",
+      "users",
+      "mitre_ids",
+      "score_breakdown",
+      "enrichment",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "Assuming the session opened by root for labuser2 is legitimate administrative activity",
+      "Unclear whether labuser2 normally logs in at this time or from this host"
+    ],
+    "recommended_actions": [
+      "Confirm with system administrators that the root-initiated session for labuser2 was authorized",
+      "Check sudo and audit logs for any subsequent privileged commands executed by labuser2",
+      "Monitor the account for anomalous behavior or lateral movement",
+      "Ensure multi-factor authentication is enforced for privileged accounts",
+      "Review PAM configuration for any misconfigurations"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "e26d6121b486c3b6",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

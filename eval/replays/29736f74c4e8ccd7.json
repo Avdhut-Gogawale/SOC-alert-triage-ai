@@ -1,0 +1,35 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.7,
+    "mitre_techniques": [
+      "Create Account"
+    ],
+    "evidence": [
+      "description",
+      "rule_id",
+      "highest_rule_level",
+      "score_breakdown",
+      "enrichment",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "Authorization status of group addition unknown",
+      "Purpose and permissions of the new group not known"
+    ],
+    "recommended_actions": [
+      "Confirm with system administrators whether the creation of group 'labuser1' was authorized",
+      "Review the permissions and membership of the newly created group",
+      "Audit recent activity of user 'labuser1' for signs of privilege escalation",
+      "Monitor the system for additional unexpected account or group changes",
+      "Document the finding in the incident tracking system for follow‑up"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "29736f74c4e8ccd7",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

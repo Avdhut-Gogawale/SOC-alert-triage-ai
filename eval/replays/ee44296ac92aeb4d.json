@@ -1,0 +1,37 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.65,
+    "mitre_techniques": [
+      "T1078"
+    ],
+    "evidence": [
+      "description",
+      "users",
+      "mitre_ids",
+      "score_breakdown",
+      "enrichment",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "reason for root-initiated session",
+      "whether labuser2 normally accesses this asset",
+      "presence of MFA for this login"
+    ],
+    "recommended_actions": [
+      "Validate that the session opened for labuser2 was authorized by an administrator",
+      "Check recent authentication logs for labuser2 and root for anomalous activity",
+      "Correlate this login with other events on the critical asset",
+      "Ensure multi-factor authentication is enforced for privileged accounts",
+      "Monitor the session for suspicious commands or privilege escalation attempts",
+      "If unauthorized, initiate incident response procedures"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "ee44296ac92aeb4d",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

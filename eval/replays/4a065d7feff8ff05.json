@@ -1,0 +1,38 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.65,
+    "mitre_techniques": [
+      "T1110.001",
+      "T1021.004"
+    ],
+    "evidence": [
+      "description",
+      "src_ip",
+      "count",
+      "users",
+      "mitre_ids",
+      "score_breakdown",
+      "enrichment.asset_criticality",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "intent of source IP 192.168.56.1",
+      "whether user avdhut was legitimately attempting login"
+    ],
+    "recommended_actions": [
+      "Correlate this event with other authentication logs for the same user and source IP",
+      "Verify with the user whether these login attempts were expected",
+      "Implement or tighten account lockout thresholds for repeated failed SSH attempts",
+      "Consider temporary blocking or rate‑limiting the source IP if further malicious activity is observed",
+      "Monitor for additional lateral movement attempts using SSH (T1021.004)"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "4a065d7feff8ff05",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

@@ -1,0 +1,37 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.62,
+    "mitre_techniques": [
+      "T1110.001"
+    ],
+    "evidence": [
+      "description",
+      "src_ip",
+      "users",
+      "mitre_ids",
+      "score_breakdown",
+      "enrichment.status",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "whether the login attempt was legitimate user error",
+      "attacker intent",
+      "presence of brute‑force pattern"
+    ],
+    "recommended_actions": [
+      "Verify the legitimacy of user avdhut's login attempt",
+      "Check account lockout settings and enforce if not already",
+      "Monitor for additional failed login attempts from 192.168.56.1",
+      "Consider enabling multi‑factor authentication for privileged accounts",
+      "Review recent activity on the critical asset victim-ubuntu"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "055dd573300ed211",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

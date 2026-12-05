@@ -1,0 +1,36 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.65,
+    "mitre_techniques": [
+      "T1531"
+    ],
+    "evidence": [
+      "description",
+      "mitre_ids",
+      "asset_criticality",
+      "score_breakdown",
+      "enrichment.status",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "originating process or user that executed userdel",
+      "whether deletion was authorized",
+      "presence of remote access at time of deletion"
+    ],
+    "recommended_actions": [
+      "Confirm with system administrators if user deletion was intentional",
+      "Check sudo / audit logs for commands leading to userdel",
+      "Review recent changes to privileged accounts",
+      "Monitor for additional account deletions or suspicious activity",
+      "If unauthorized, consider restoring user and investigating compromise"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "a9480876ba581507",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

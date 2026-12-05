@@ -1,0 +1,4 @@
+activity_id,start_utc,end_utc,source,target,description,label,include_in_dataset,notes,activity_type,run,split
+FIX001,2026-12-03 09:39:38,2026-12-03 09:39:55,kali,victim-ubuntu,SSH brute force; non-existent user,true_positive,yes,,brute_fail,1,dev
+FIX002,2026-12-03 09:42:55,2026-12-03 09:43:17,kali,victim-ubuntu,SSH brute force; non-existent user,true_positive,yes,,brute_fail,2,dev
+FIX003,2026-12-03 09:46:17,2026-12-03 09:46:36,kali,victim-ubuntu,SSH brute force; non-existent user,true_positive,yes,,brute_fail,3,test

@@ -1,0 +1,35 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.65,
+    "mitre_techniques": [
+      "T1078"
+    ],
+    "evidence": [
+      "description",
+      "users",
+      "mitre_ids",
+      "score_breakdown",
+      "enrichment",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "Reason for root (uid=0) initiating session for labuser2 is unknown",
+      "Whether this login aligns with scheduled admin tasks"
+    ],
+    "recommended_actions": [
+      "Validate that the login for labuser2 was authorized and expected",
+      "Check subsequent activity of labuser2 on the critical asset",
+      "Correlate this event with other authentication logs for anomalies",
+      "Ensure MFA is enforced for privileged accounts",
+      "If suspicious, consider resetting credentials for labuser2 and investigating further"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "4aeca8c2fc02f49b",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

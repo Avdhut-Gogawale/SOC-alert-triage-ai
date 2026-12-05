@@ -1,0 +1,37 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.65,
+    "mitre_techniques": [
+      "T1548.003"
+    ],
+    "evidence": [
+      "description",
+      "users",
+      "mitre_ids",
+      "score_breakdown",
+      "enrichment",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "authorization status of user avdhut for root sudo",
+      "whether the ls /root command was part of legitimate admin task",
+      "presence of other suspicious activity on the host"
+    ],
+    "recommended_actions": [
+      "Confirm that user avdhut is permitted to execute sudo to root",
+      "Review sudo logs for additional commands by avdhut",
+      "Check for any unexpected changes in /root directory",
+      "Validate that no malicious binaries were executed",
+      "Increase monitoring on the critical asset",
+      "If unauthorized, revoke sudo privileges and investigate"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "b9f9d87303ab7013",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

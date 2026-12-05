@@ -1,0 +1,38 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.65,
+    "mitre_techniques": [
+      "T1078",
+      "T1021"
+    ],
+    "evidence": [
+      "description",
+      "src_ip",
+      "users",
+      "score_breakdown",
+      "enrichment.asset_criticality",
+      "mitre_ids",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "whether the login by user avdhut was authorized",
+      "legitimacy of source IP 192.168.56.1 within the environment",
+      "presence of any post‑login malicious activity"
+    ],
+    "recommended_actions": [
+      "Confirm with user avdhut whether the SSH login at 2026-12-02 06:22:28 was expected",
+      "Correlate this login with other logs (e.g., sudo, command execution, file access) to detect suspicious behavior",
+      "If the login is unauthorized, disable the account and rotate credentials",
+      "Review SSH configuration and enforce MFA or key‑based authentication",
+      "Monitor the host for lateral movement or privilege escalation attempts"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "14a9742f0029bb39",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

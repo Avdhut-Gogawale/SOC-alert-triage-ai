@@ -1,0 +1,32 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.62,
+    "mitre_techniques": [
+      "T1531"
+    ],
+    "evidence": [
+      "description",
+      "mitre_ids",
+      "score_breakdown",
+      "enrichment",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "No evidence confirming whether the user deletion was authorized or malicious"
+    ],
+    "recommended_actions": [
+      "Verify if the deletion of user 'labuser1' was an authorized administrative action",
+      "Review recent privileged account activity on victim-ubuntu for signs of abuse",
+      "Correlate this event with other logs (e.g., sudo, authentication) to determine context",
+      "If the deletion was unauthorized, initiate incident response procedures including containment and forensic analysis"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "94c597f4c5d09324",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

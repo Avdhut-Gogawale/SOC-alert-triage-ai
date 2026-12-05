@@ -1,0 +1,38 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.72,
+    "mitre_techniques": [
+      "T1078",
+      "T1021"
+    ],
+    "evidence": [
+      "description",
+      "src_ip",
+      "users",
+      "score_breakdown.total",
+      "enrichment.asset_criticality",
+      "mitre_ids",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "User avdhut's login authorization not confirmed",
+      "No external threat intelligence linking src_ip",
+      "No indication of privilege escalation beyond login"
+    ],
+    "recommended_actions": [
+      "Confirm with user avdhut whether the login was expected",
+      "Check for concurrent sessions from same user or IP",
+      "Review recent logs on victim-ubuntu for suspicious commands",
+      "Ensure MFA is enabled for SSH access",
+      "Monitor for further authentication attempts from 192.168.56.1"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "393875bafc836636",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

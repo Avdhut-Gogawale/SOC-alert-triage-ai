@@ -1,0 +1,20 @@
+# Allowlist rules for likely-noise incidents.
+# Every rule MUST have id, match, reason, owner, and review_date.
+# A match only tags an incident as likely noise; scoring and hard overrides still apply.
+
+rules:
+  - id: wazuh-lifecycle
+    match:
+      agent_name: "wazuh"
+      rule_ids: ["502", "503", "506"]
+    reason: Expected Wazuh manager/agent startup and status events
+    owner: secops-lab
+    review_date: "2026-12-31"
+
+  - id: victim-apt-maintenance
+    match:
+      agent_name: "victim-ubuntu"
+      rule_ids: ["2902", "2904"]
+    reason: Routine dpkg package install and half-configured notifications on victim-ubuntu
+    owner: secops-lab
+    review_date: "2026-12-31"

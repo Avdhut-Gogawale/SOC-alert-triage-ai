@@ -1,0 +1,27 @@
+services:
+  triage:
+    build: .
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data:ro
+      - ./config:/app/config:ro
+      - ./out:/app/out
+    command:
+      [
+        "--alerts", "/app/data/raw/alerts.json",
+        "--config-dir", "/app/config",
+        "--ledger", "/app/out/ledger.jsonl",
+        "--reports-dir", "/app/out/reports"
+      ]
+
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["ollama"]
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+
+volumes:
+  ollama_data:

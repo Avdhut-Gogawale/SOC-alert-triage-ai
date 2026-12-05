@@ -1,0 +1,37 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.73,
+    "mitre_techniques": [
+      "T1110.001"
+    ],
+    "evidence": [
+      "description",
+      "src_ip",
+      "count",
+      "mitre_ids",
+      "score_breakdown.total",
+      "enrichment.asset_criticality",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "Source IP 192.168.56.30 is assumed to be internal legitimate user",
+      "No information about which user account was targeted",
+      "No evidence of successful login after failures"
+    ],
+    "recommended_actions": [
+      "Validate whether the login attempts from 192.168.56.30 were authorized",
+      "Check for any successful authentication for the same user/account",
+      "Correlate with other logs for lateral movement or privilege escalation",
+      "If unauthorized, consider blocking or restricting the source IP",
+      "Review PAM policies and enforce account lockout after repeated failures"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "0b3a3276704a26b2",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

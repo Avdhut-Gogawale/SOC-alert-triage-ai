@@ -1,0 +1,33 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.75,
+    "mitre_techniques": [
+      "T1548.003"
+    ],
+    "evidence": [
+      "description",
+      "mitre_ids",
+      "score_breakdown",
+      "enrichment.asset_criticality",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "User avdhut's intent for running sudo is unknown",
+      "No evidence whether this sudo usage was authorized"
+    ],
+    "recommended_actions": [
+      "Verify that the sudo command executed by user avdhut was authorized and part of normal duties",
+      "Check avdhut's role, group memberships, and recent activity on the host",
+      "Review sudo logs for additional unexpected commands or repeated escalations",
+      "Monitor the endpoint for further privilege escalation attempts or suspicious activity"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "d39cb14507fc8f45",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

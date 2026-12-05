@@ -1,0 +1,16 @@
+# Asset criticality map for known Wazuh agents.
+# Allowed criticalities: critical, high, medium, low
+
+default_criticality: low
+
+assets:
+  victim-ubuntu:
+    # Critical: every attack scenario in this dataset (brute force, cron persistence,
+    # backdoor SSH key, web scan) targets this host directly.
+    criticality: critical
+    role: Lab Linux target host (sshd + Apache)
+  wazuh:
+    # Medium: not targeted by any attack scenario in this dataset, though compromise
+    # would blind detection in a real deployment so it is not rated low.
+    criticality: medium
+    role: SIEM manager and alert collector

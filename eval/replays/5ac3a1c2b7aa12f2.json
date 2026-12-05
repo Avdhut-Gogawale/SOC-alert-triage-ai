@@ -1,0 +1,37 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.6,
+    "mitre_techniques": [
+      "T1078",
+      "T1021"
+    ],
+    "evidence": [
+      "description",
+      "src_ip",
+      "users",
+      "score_breakdown.total",
+      "enrichment.asset_criticality",
+      "mitre_ids",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "Assume the source IP 192.168.56.1 is an internal address and may be authorized",
+      "User avdhut's login legitimacy is not confirmed"
+    ],
+    "recommended_actions": [
+      "Verify the legitimacy of the login for user avdhut from 192.168.56.1",
+      "Check recent activity on the critical asset (victim-ubuntu) for any suspicious actions",
+      "Monitor for additional authentication attempts from the same source IP",
+      "Correlate this event with other logs (e.g., sudo, file access) to detect potential misuse",
+      "Consider enforcing multi-factor authentication for privileged accounts"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "5ac3a1c2b7aa12f2",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

@@ -1,0 +1,35 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.7,
+    "mitre_techniques": [
+      "T1078"
+    ],
+    "evidence": [
+      "description",
+      "users",
+      "mitre_ids",
+      "score_breakdown",
+      "enrichment.asset_criticality",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "Whether user avdhut is authorized for privileged sudo access",
+      "Intent of the session (legitimate admin task vs malicious)"
+    ],
+    "recommended_actions": [
+      "Verify sudoers configuration for user avdhut",
+      "Correlate this event with other logs for unusual activity",
+      "Review commands executed during the sudo session",
+      "If unauthorized, revoke sudo rights and investigate further",
+      "Increase monitoring of privileged sessions on the critical asset"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "fd9b64e0a5f15e4d",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

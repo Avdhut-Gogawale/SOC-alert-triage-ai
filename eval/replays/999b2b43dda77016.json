@@ -1,0 +1,32 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.6,
+    "mitre_techniques": [
+      "Create Account"
+    ],
+    "evidence": [
+      "description",
+      "score_breakdown.rule_level",
+      "score_breakdown.asset_criticality",
+      "enrichment.asset_criticality",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "Whether the group creation was part of an authorized administrative action"
+    ],
+    "recommended_actions": [
+      "Check change management records for approval of group 'labuser1' creation",
+      "Verify that the group permissions are appropriate and do not grant excessive privileges",
+      "Monitor the account for abnormal activity",
+      "If unauthorized, remove the group and investigate the source of the command"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "999b2b43dda77016",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

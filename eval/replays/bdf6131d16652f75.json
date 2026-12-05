@@ -1,0 +1,38 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.65,
+    "mitre_techniques": [
+      "T1110.001"
+    ],
+    "evidence": [
+      "description",
+      "src_ip",
+      "users",
+      "count",
+      "mitre_ids",
+      "score_breakdown.total",
+      "enrichment.asset_criticality",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "Is 192.168.56.1 an authorized administrative source for the asset?",
+      "Was user avdhut expected to log in at this time?",
+      "Is this a legitimate mistyped password or a password‑guessing attempt?"
+    ],
+    "recommended_actions": [
+      "Check authentication logs for any successful login from avdhut or the source IP",
+      "Verify that the source IP is permitted for privileged access to the critical asset",
+      "If the IP is unauthorized, consider blocking or network‑segmenting it",
+      "Implement or tighten account lockout policies after repeated failed attempts",
+      "Increase monitoring and alerting on PAM failures for critical assets"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "bdf6131d16652f75",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

@@ -1,0 +1,33 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.6,
+    "mitre_techniques": [
+      "T1531"
+    ],
+    "evidence": [
+      "INCIDENT_CONTEXT.description",
+      "INCIDENT_CONTEXT.mitre_ids",
+      "UNTRUSTED_ALERT_DATA",
+      "INCIDENT_CONTEXT.score_breakdown.total"
+    ],
+    "unconfirmed": [
+      "Who initiated the user deletion",
+      "Whether the deletion was authorized by change management"
+    ],
+    "recommended_actions": [
+      "Confirm with system administrators if the deletion of labuser1 was intentional",
+      "Check privileged access logs for the time of the event",
+      "Review recent change management tickets for account removal approvals",
+      "Monitor the system for any further unexpected account or permission changes",
+      "If unauthorized, initiate incident response procedures to assess impact"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "73e9e41384408e7f",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

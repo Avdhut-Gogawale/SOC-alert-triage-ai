@@ -1,0 +1,39 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.65,
+    "mitre_techniques": [
+      "T1078",
+      "T1021"
+    ],
+    "evidence": [
+      "description",
+      "src_ip",
+      "users",
+      "score_breakdown.total",
+      "enrichment.asset_criticality",
+      "mitre_ids",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "Whether 192.168.56.30 is an authorized internal host for labuser2",
+      "If multiple rapid logins are expected for labuser2's workflow",
+      "If any lateral movement followed this login"
+    ],
+    "recommended_actions": [
+      "Validate that the login from 192.168.56.30 by user labuser2 was authorized",
+      "Check recent activity on the session(s) associated with these logins",
+      "Review labuser2's account for signs of compromise or credential reuse",
+      "Ensure MFA or additional controls are enforced for privileged accounts",
+      "Monitor for further authentication events from this source IP",
+      "If unauthorized, consider disabling the account or blocking the source IP"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "1d9deb7331c67064",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

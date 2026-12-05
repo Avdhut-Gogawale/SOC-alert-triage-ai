@@ -1,0 +1,36 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.65,
+    "mitre_techniques": [
+      "T1548.003"
+    ],
+    "evidence": [
+      "description",
+      "users",
+      "mitre_ids",
+      "score_breakdown",
+      "enrichment",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "User avdhut's legitimate need for root access is unknown",
+      "Whether sudo usage aligns with normal admin activity on this host",
+      "No indication of malicious intent beyond the sudo event"
+    ],
+    "recommended_actions": [
+      "Verify that user avdhut is authorized to execute sudo to root on this asset",
+      "Review sudo logs and command history for additional suspicious commands",
+      "Correlate this activity with other logs (e.g., authentication, network) for signs of lateral movement",
+      "Consider tightening sudo policies or implementing just‑in‑time elevation",
+      "Increase monitoring for further privilege escalation attempts on this critical asset"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "e5471f3f3fbb96cc",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}

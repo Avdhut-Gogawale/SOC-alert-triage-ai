@@ -1,0 +1,38 @@
+{
+  "verdict": {
+    "verdict": "review",
+    "confidence": 0.7,
+    "mitre_techniques": [
+      "T1110.001"
+    ],
+    "evidence": [
+      "description",
+      "src_ip",
+      "count",
+      "mitre_ids",
+      "score_breakdown.total",
+      "enrichment.asset_criticality",
+      "UNTRUSTED_ALERT_DATA"
+    ],
+    "unconfirmed": [
+      "actual user intended to log in",
+      "whether the source IP belongs to an authorized device",
+      "account lockout policy status",
+      "presence of multi-factor authentication"
+    ],
+    "recommended_actions": [
+      "Verify if the login attempts from 192.168.56.30 correspond to a legitimate user or service",
+      "Check account lockout settings and ensure they are appropriately configured",
+      "Review additional SSH logs for repeated failures or successful logins from the same source",
+      "Consider temporarily restricting SSH access from the source IP pending investigation",
+      "Implement or enforce multi-factor authentication for privileged accounts"
+    ]
+  },
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_hash": "74221ed0f91085f2",
+  "validation_status": "valid",
+  "attempts": 1,
+  "cached": false,
+  "error": null
+}
