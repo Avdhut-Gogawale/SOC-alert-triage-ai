@@ -127,7 +127,7 @@ def sample_auto_suppressed(
         return []
 
     sample_size = min(len(suppressed), max(1, math.ceil(len(suppressed) * fraction)))
-    rng = random.Random(seed)
+    rng = random.Random(seed)  # nosec B311 - non-cryptographic 10% sampling for human review
     sampled = rng.sample(suppressed, sample_size)
 
     if output_path is not None:

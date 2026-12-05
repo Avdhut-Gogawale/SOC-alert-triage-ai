@@ -145,7 +145,8 @@ class GroqAdapter(LLMProviderAdapter):
                 break
             self.sleep_fn(self.backoff_seconds * (2**attempt))
 
-        assert resp is not None
+        if resp is None:
+            raise RuntimeError("Groq request failed before receiving a response")
         if resp.status_code != 200:
             raise RuntimeError(f"Groq HTTP {resp.status_code}")
 
